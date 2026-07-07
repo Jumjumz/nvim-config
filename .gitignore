@@ -1,0 +1,24 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+# Ignore lazy.nvim's lockfile state if you prefer to always pull the absolute latest plugin versions
+# (Optional: Comment this out if you WANT to lock your plugin versions across machines)
+# lazy-lock.json
+
+# Ignore local swap, backup, and undo histories generated while coding
+*.swp
+*.swo
+.netrwhist
+undo/
+backups/
+swaps/
+
+# Ignore local server configuration or cache directories some LSPs drop in
+.lspservers/
+.DS_Store
