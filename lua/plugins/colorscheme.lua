@@ -36,6 +36,15 @@ return {
         -- glsl
         hl["@variable.glsl"] = { italic = true, fg = "#8BE9FD" }
         hl["@property.glsl"] = { italic = true, fg = "#FF7EFA" }
+        -- go
+        hl["@keyword.import.go"] = { fg = "#8EC07C" }
+        hl["@variable.go"] = { italic = true, fg = "#8BE9FD" }
+        hl["@module.go"] = { bold = true, fg = "#FDEC70" }
+        hl["@type.builtin.go"] = { bold = true, fg = "#FB5245" }
+        hl["@variable.member.go"] = { bold = true, italic = true, fg = "#FF7EFA" }
+        hl["@property.go"] = { bold = true, italic = true, fg = "#FF7EFA" }
+        hl["@character.printf"] = { bold = true, italic = true, fg = "#93A4FD" }
+        hl["@punctuation.bracket.go"] = { italic = true, fg = "#D3869B" }
       end,
     },
   },
